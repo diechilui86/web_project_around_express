@@ -1,7 +1,7 @@
 {
   "name": "web_project_around_express",
   "version": "1.0.0",
-  "description": "Proyecto web interactivo desarrollado como parte del aprendizaje de desarrollo web. La aplicación permite a los usuarios editar su perfil, agregar y eliminar tarjetas de lugares, marcar tarjetas como favoritas y visualizar imágenes en ventanas emergentes.",
+  "description": "API REST de solo lectura con Express y TypeScript para listar usuarios y tarjetas de lugares, y consultar un usuario por su ID. Los datos se leen desde archivos JSON.",
   "main": "dist/app.js",
   "scripts": {
     "build": "tsc",
