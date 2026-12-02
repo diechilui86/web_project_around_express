@@ -1,0 +1,37 @@
+{
+  "name": "web_project_around_express",
+  "version": "1.0.0",
+  "description": "Proyecto web interactivo desarrollado como parte del aprendizaje de desarrollo web. La aplicación permite a los usuarios editar su perfil, agregar y eliminar tarjetas de lugares, marcar tarjetas como favoritas y visualizar imágenes en ventanas emergentes.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "dev": "tsx watch src/app.ts",
+    "lint": "eslint src/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diechilui86/web_project_around_express.git"
+  },
+  "author": "Diego Chiluisa",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/diechilui86/web_project_around_express/issues"
+  },
+  "homepage": "https://github.com/diechilui86/web_project_around_express#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.74.0"
+  }
+}
