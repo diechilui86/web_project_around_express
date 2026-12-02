@@ -10,7 +10,7 @@ const getUsers: RequestHandler = async (req, res) => {
     res.status(200).json(JSON.parse(usersData));
   } catch (error) {
     console.error("Error reading users data:", error);
-    res.status(500).json({ message: "Error reading users data" });
+    res.status(500).json({ message: "Ha ocurrido un error en el servidor" });
   }
 };
 
@@ -29,7 +29,7 @@ const getUsersWithId: RequestHandler<{ userId: string }> = async (req, res) => {
     }
   } catch (error) {
     console.error("Error reading users data:", error);
-    res.status(500).json({ message: "Error reading users data" });
+    res.status(500).json({ message: "Ha ocurrido un error en el servidor" });
   }
 };
 
